@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "Bash(pnpm create vite:*)",
+      "Bash(pnpm add:*)",
+      "Bash(pnpm dlx:*)"
+    ]
+  }
+}
