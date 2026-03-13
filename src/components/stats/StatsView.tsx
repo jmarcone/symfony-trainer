@@ -50,10 +50,8 @@ export function StatsView({
           </p>
         </div>
         <AlertDialog open={open} onOpenChange={setOpen}>
-          <AlertDialogTrigger asChild>
-            <button className="px-4 py-2 border border-red-500/50 text-red-400 hover:bg-red-500/10 rounded-md text-sm transition-colors">
-              Clear Data
-            </button>
+          <AlertDialogTrigger className="px-4 py-2 border border-red-500/50 text-red-400 hover:bg-red-500/10 rounded-md text-sm transition-colors">
+            Clear Data
           </AlertDialogTrigger>
           <AlertDialogContent className="bg-slate-800 border-slate-700">
             <AlertDialogHeader>

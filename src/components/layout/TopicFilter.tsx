@@ -27,7 +27,7 @@ export function TopicFilter({
         <label className="font-medium text-slate-300 whitespace-nowrap">
           Filter by Topic:
         </label>
-        <Select value={selectedTag} onValueChange={onTagChange}>
+        <Select value={selectedTag} onValueChange={(v) => onTagChange(v ?? "all")}>
           <SelectTrigger className="w-full bg-slate-900 border-slate-600 text-white">
             <SelectValue />
           </SelectTrigger>
